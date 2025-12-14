@@ -1,0 +1,17 @@
+
+numpy==1.23.5
+
+tensorflow==2.15.0
+
+nibabel
+nilearn
+opencv-python
+scikit-image
+scikit-learn
+pandas
+Pillow
+matplotlib
+seaborn
+kagglehub
+jupyter
+git+https://github.com/miykael/gif_your_nifti.git
